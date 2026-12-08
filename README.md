@@ -186,9 +186,15 @@ pip install -r requirements.txt
 
 ---
 
-## 📚 Related Publication
+## 📚 Related Publications
 
-Anwar, S. & Giglietto, F. (2024). **Facebook Reactions as Emotional Indicators: Analyzing Public Engagement with COVID-19 Pandemic News on Indian Media Platforms During the Early Lockdown Phase.** *Frontiers in Sociology*, 9, 1379265. https://doi.org/10.3389/fsoc.2024.1379265
+**Doctoral thesis (the study implemented in this repository)**
+
+Anwar, S. (2025). *"Facebook Reactions" as Emotional Indicators: A Multi-Method Approach to Analyzing User Engagement with COVID-19 News on Indian Media Platforms* [Doctoral dissertation, University of Urbino Carlo Bo]. https://ora.uniurb.it/handle/11576/2761691
+
+**Literature review**
+
+Anwar, S., & Giglietto, F. (2024). Facebook reactions in the context of politics and social issues: A systematic literature review. *Frontiers in Sociology*, 9, 1379265. https://doi.org/10.3389/fsoc.2024.1379265
 
 ---
 

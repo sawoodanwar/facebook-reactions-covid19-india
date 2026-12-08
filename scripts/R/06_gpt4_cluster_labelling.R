@@ -2,7 +2,7 @@
 # Script 06: GPT-4 Assisted Cluster Labelling
 # Facebook Reactions COVID-19 India — Doctoral Thesis
 # Author: Sawood Anwar | University of Urbino Carlo Bo
-# Publication: Frontiers in Sociology, 2024 | DOI: 10.3389/fsoc.2024.1379265
+# Thesis: Anwar (2025), University of Urbino Carlo Bo | https://ora.uniurb.it/handle/11576/2761691
 #
 # Model: gpt-4-0125-preview (GPT-4 Turbo, January 25 2024)
 #   Context window : 128,000 tokens

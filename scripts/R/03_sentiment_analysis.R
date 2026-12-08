@@ -2,7 +2,7 @@
 # Script 03: Lexicon-Based Sentiment Analysis
 # Facebook Reactions COVID-19 India — Doctoral Thesis
 # Author: Sawood Anwar | University of Urbino Carlo Bo
-# Publication: Frontiers in Sociology, 2024 | DOI: 10.3389/fsoc.2024.1379265
+# Thesis: Anwar (2025), University of Urbino Carlo Bo | https://ora.uniurb.it/handle/11576/2761691
 #
 # Package: sentimentr (Rinker, 2015-2024)
 # See Thesis Chapter 4, Section 4.4 (pp. 64-68) and Appendix D

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this code or methodology, please cite both the journal article and the doctoral thesis below."
+message: "If you use this code or methodology, please cite the doctoral thesis below."
 type: software
 title: "Facebook Reactions as Emotional Indicators: Multi-Method Analysis of COVID-19 News Engagement on Indian Media Platforms"
 abstract: >
   This repository contains the full analytical code for the doctoral dissertation
-  and associated journal article by Sawood Anwar (University of Urbino Carlo Bo, 2025).
+  by Sawood Anwar (University of Urbino Carlo Bo, 2025).
   It employs a mixed-methods approach — combining time-series analysis, BERTopic
   embedding-based topic modelling, LLM-assisted cluster labelling, and lexicon-based
   sentiment analysis — to examine 68,319 Facebook posts from four major English-language
@@ -26,10 +26,6 @@ url: "https://sawoodanwar.github.io/"
 license: MIT
 version: "1.0.0"
 date-released: "2025-09-22"
-identifiers:
-  - type: doi
-    value: "10.3389/fsoc.2024.1379265"
-    description: "DOI of the associated peer-reviewed journal article (Frontiers in Sociology, 2024)"
 keywords:
   - Facebook Reactions
   - COVID-19
@@ -48,32 +44,28 @@ keywords:
   - Indian Express
   - Hindustan Times
 preferred-citation:
-  type: article
+  type: thesis
   authors:
     - family-names: Anwar
       given-names: Sawood
       orcid: "https://orcid.org/0009-0000-2819-9179"
-    - family-names: Giglietto
-      given-names: Fabio
-  title: "Facebook Reactions as Emotional Indicators: Analyzing Public Engagement with COVID-19 Pandemic News on Indian Media Platforms During the Early Lockdown Phase"
-  journal: "Frontiers in Sociology"
-  volume: "9"
-  article-number: "1379265"
-  year: 2024
-  doi: "10.3389/fsoc.2024.1379265"
-  url: "https://doi.org/10.3389/fsoc.2024.1379265"
-  issn: "2297-7775"
+  title: '"Facebook Reactions" as Emotional Indicators: A Multi-Method Approach to Analyzing User Engagement with COVID-19 News on Indian Media Platforms'
+  institution:
+    name: "University of Urbino Carlo Bo"
+    city: Urbino
+    country: IT
+  year: 2025
+  url: "https://ora.uniurb.it/handle/11576/2761691"
 references:
-  - type: thesis
+  - type: article
     authors:
       - family-names: Anwar
         given-names: Sawood
-        orcid: "https://orcid.org/0009-0000-2819-9179"
-    title: '"Facebook Reactions" as Emotional Indicators: A Multi-Method Approach to Analyzing User Engagement with COVID-19 News on Indian Media Platforms'
-    institution:
-      name: "University of Urbino Carlo Bo"
-      city: Urbino
-      country: IT
-    notes: "PhD thesis, Cycle XXXVII, Academic Year 2023/2024"
-    year: 2025
-    url: "https://ora.uniurb.it/handle/11576/2761691"
+      - family-names: Giglietto
+        given-names: Fabio
+    title: "Facebook reactions in the context of politics and social issues: A systematic literature review"
+    journal: "Frontiers in Sociology"
+    volume: "9"
+    start: "1379265"
+    year: 2024
+    doi: "10.3389/fsoc.2024.1379265"
